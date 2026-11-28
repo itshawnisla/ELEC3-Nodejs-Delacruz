@@ -1,0 +1,11 @@
+{
+  "name": "n4-server",
+  "version": "1.0.0",
+  "description": "Basic HTTP server using Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "[YOUR FULL NAME]",
+  "license": "ISC"
+}
