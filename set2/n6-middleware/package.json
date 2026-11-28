@@ -1,0 +1,9 @@
+{
+  "name": "n6-middleware",
+  "version": "1.0.0",
+  "description": "Students REST API extended with custom middleware",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "author": "[YOUR FULL NAME]",
+  "license": "ISC"
+}
